@@ -5,46 +5,121 @@
     <title>Home</title>
     <script src="js/bootstrap.bundle.js"></script>
     <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
 </head>
 <body>
-<header class="d-flex justify-content-center py-3">
-    <ul class="nav nav-pills">
-        <li class="nav-item"><a href="#" class="nav-link active" aria-current="page">Home</a></li>
-        <li class="nav-item dropdown position-static">
-            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
-               aria-expanded="false">
-                Mega Menu
-            </a>
-            <div class="dropdown-menu w-100 mt-3" aria-labelledby="navbarDropdown">
-                <div class="container">
-                    <div class="row">
-                        <div class="col-md-4">
-                            <h3 class="dropdown-header">Category 1</h3>
-                            <a class="dropdown-item" href="#">Link 1</a>
-                            <a class="dropdown-item" href="#">Link 2</a>
-                            <a class="dropdown-item" href="#">Link 3</a>
-                        </div>
-                        <div class="col-md-4">
-                            <h3 class="dropdown-header">Category 2</h3>
-                            <a class="dropdown-item" href="#">Link 4</a>
-                            <a class="dropdown-item" href="#">Link 5</a>
-                            <a class="dropdown-item" href="#">Link 6</a>
-                        </div>
-                        <div class="col-md-4">
-                            <h3 class="dropdown-header">Category 3</h3>
-                            <a class="dropdown-item" href="#">Link 7</a>
-                            <a class="dropdown-item" href="#">Link 8</a>
-                            <a class="dropdown-item" href="#">Link 9</a>
+<header class="navbar navbar-expand-lg py-3 border-bottom">
+    <div class="container-fluid">
+
+        <!--Logo -->
+        <a href="#" class="navbar-brand fw-bold"><h1>VIVA</h1></a>
+
+        <!--burger-->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+            <ul class="navbar-nav mb-2 mb-lg-0">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Home</a>
+                </li>
+
+                <!-- Cars Mega Menu -->
+                <li class="nav-item dropdown position-static">
+                    <a class="nav-link dropdown-toggle" href="#" id="carsDropdown" role="button" data-bs-toggle="dropdown"
+                       aria-expanded="false">
+                        Cars
+                    </a>
+
+                    <div class="dropdown-menu w-100 p-3" aria-labelledby="carsDropdown">
+                        <div class="container">
+                            <div class="row g-4">
+                                <div class="col-12 col-md-4">
+                                    <h6 class="dropdown-header">Electric Vehicles</h6>
+                                    <a class="dropdown-item" href="#">Link 1</a>
+                                    <a class="dropdown-item" href="#">Link 2</a>
+                                    <a class="dropdown-item" href="#">Link 3</a>
+                                </div>
+                                <div class="col-12 col-md-4">
+                                    <h6 class="dropdown-header">Range Extended Vehicles</h6>
+                                    <a class="dropdown-item" href="#">Link 4</a>
+                                    <a class="dropdown-item" href="#">Link 5</a>
+                                    <a class="dropdown-item" href="#">Link 6</a>
+                                </div>
+                                <div class="col-12 col-md-4">
+                                    <h6 class="dropdown-header">Combustion Engine Vehicles</h6>
+                                    <a class="dropdown-item" href="#">Link 7</a>
+                                    <a class="dropdown-item" href="#">Link 8</a>
+                                    <a class="dropdown-item" href="#">Link 9</a>
+                                </div>
+                            </div>
                         </div>
                     </div>
-                </div>
-            </div>
-        </li>
-        <li class="nav-item"><a href="#" class="nav-link">Features</a></li>
-        <li class="nav-item"><a href="#" class="nav-link">Pricing</a></li>
-        <li class="nav-item"><a href="#" class="nav-link">FAQs</a></li>
-        <li class="nav-item"><a href="#" class="nav-link">About</a></li>
-    </ul>
+                </li>
+
+                <!-- Finance Mega Menu -->
+                <li class="nav-item dropdown position-static">
+                    <a class="nav-link dropdown-toggle" href="#" id="financeDropdown" role="button"
+                       data-bs-toggle="dropdown" aria-expanded="false">
+                        Finance
+                    </a>
+
+                    <div class="dropdown-menu w-100 p-3" aria-labelledby="financeDropdown">
+                        <div class="container">
+                            <div class="row g-4">
+                                <div class="col-12 col-md-4">
+                                    <h6 class="dropdown-header">Personal Finance</h6>
+                                    <a class="dropdown-item" href="#">Personal Loan</a>
+                                    <a class="dropdown-item" href="#">Car Financing</a>
+                                    <a class="dropdown-item" href="#">Leasing</a>
+                                </div>
+                                <div class="col-12 col-md-4">
+                                    <h6 class="dropdown-header">Business Finance</h6>
+                                    <a class="dropdown-item" href="#">Business Loan</a>
+                                    <a class="dropdown-item" href="#">Fleet Financing</a>
+                                    <a class="dropdown-item" href="#">Commercial Leasing</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+
+                <!-- Service Mega Menu -->
+                <li class="nav-item dropdown position-static">
+                    <a class="nav-link dropdown-toggle" href="#" id="serviceDropdown" role="button"
+                       data-bs-toggle="dropdown" aria-expanded="false">
+                        Service
+                    </a>
+
+                    <div class="dropdown-menu w-100 p-3" aria-labelledby="serviceDropdown">
+                        <div class="container">
+                            <div class="row g-4">
+                                <div class="col-12 col-md-4">
+                                    <h6 class="dropdown-header">New Vehicles</h6>
+                                    <a class="dropdown-item" href="#">Link 1</a>
+                                    <a class="dropdown-item" href="#">Link 2</a>
+                                    <a class="dropdown-item" href="#">Link 3</a>
+                                </div>
+                                <div class="col-12 col-md-4">
+                                    <h6 class="dropdown-header">Used Vehicles</h6>
+                                    <a class="dropdown-item" href="#">Link 4</a>
+                                    <a class="dropdown-item" href="#">Link 5</a>
+                                    <a class="dropdown-item" href="#">Link 6</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+
+            </ul>
+        </div>
+
+    </div>
 </header>
+
+
 </body>
 </html>
